@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Large / generated artifacts -- regenerate locally, don't commit
+features.csv
+failed_files.txt
+*.joblib
+face_landmarker.task
+
+# Dataset (download separately per README, don't commit images)
+Images/
+*.jpg
+*.jpeg
+*.png
+!dashboard_preview.png
+!report_only.png
+
+# OS clutter
+.DS_Store
+Thumbs.db
